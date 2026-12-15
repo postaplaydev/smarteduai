@@ -1,7 +1,7 @@
 {
   "app_version": "1.0.2",
   "data_version": "20261215_01",
-  "app_apk": "20261215_01",
+  "app_apk": "https://raw.githubusercontent.com/postaplaydev/smarteduai/refs/heads/main/smartedu-ai.apk",
   "app_windows": "20261215_01",
   "app_config_url": "20261215_01"
 }
